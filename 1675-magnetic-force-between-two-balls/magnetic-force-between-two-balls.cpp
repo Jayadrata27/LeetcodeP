@@ -4,7 +4,7 @@ public:
         int n = position.size();
         int ballCount = 1, bucketPosition = position[0];
         for (int i = 1; i < n; i++) {
-            if (position[i] - bucketPosition >= minDist) {
+            if (position[i] - bucketPosition >=minDist) {
                 ballCount++;
                 bucketPosition = position[i];
             }
