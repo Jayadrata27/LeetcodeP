@@ -17,7 +17,7 @@ public:
         for(int i=1;i<position[1].size();i++){
             ans.push_back(position[1][i]);
         }
-        for(int i=2;i<=9;i++){
+        for(int i=2;i<position.size();i++){
            if(position[i].size()==0){
             break;
            }
