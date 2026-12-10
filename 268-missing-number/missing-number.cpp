@@ -2,17 +2,15 @@ class Solution {
 public:
     int missingNumber(vector<int>& nums) {
         int n=nums.size();
-
-        int x=0;
+        int ans1=0;
         for(int i=0;i<n;i++){
-           x=x^nums[i];
+            ans1=ans1^nums[i];
         }
-        int y=0;
-        for(int j=1;j<=n;j++){
-            y=y^j;
+        int ans2=0;
+        for(int i=1;i<=n;i++){
+            ans2=ans2^i;
         }
-
-        return x^y;
-
+        int ans=ans1^ans2;
+        return ans;
     }
 };
