@@ -1,9 +1,9 @@
 class Solution {
 public:
     string sortVowels(string s) {
-        vector<int>upper(26,0);
         vector<int>lower(26,0);
-        // select and count the vowel
+        vector<int>upper(26,0);
+
         for(int i=0;i<s.size();i++){
             if(s[i]=='A' || s[i]=='E' || s[i]=='I' || s[i]=='O' || s[i]=='U'){
                 upper[s[i]-'A']++;
@@ -15,29 +15,25 @@ public:
             }
         }
         string ans;
-        // sort the vowel
-        // for upper
         for(int i=0;i<26;i++){
-            char c='A'+i;
+            char ch='A'+i;
             while(upper[i]){
-              ans+=c;
-              upper[i]--;
+               ans+=ch;
+               upper[i]--;
             }
         }
-        // for lower
         for(int i=0;i<26;i++){
-            char c='a'+i;
+            char ch='a'+i;
             while(lower[i]){
-                ans+=c;
-                lower[i]--;
+              ans+=ch;
+              lower[i]--;
             }
         }
-        // Insert the vowel at right position
         int first=0,second=0;
         while(second<ans.size()){
             if(s[first]=='#'){
-                s[first]=ans[second];
-                second++;
+               s[first]=ans[second];
+               second++;
             }
             first++;
         }
