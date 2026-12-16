@@ -7,16 +7,19 @@ public:
             freq[s[i]]++;
         }
         int length=0;
-        bool odd=0;
+        bool odd=false;
         for(int i=0;i<256;i++){
-           if(freq[i]%2 && freq[i]!=0){
+           if(freq[i]%2==1){
                length+=freq[i]-1;
-               odd=1;
+               odd=true;
            }
            else{
              length+=freq[i];
            }
         }
-        return length+odd;
+        if(odd){
+            length++;
+        }
+        return length;
     }
 };
