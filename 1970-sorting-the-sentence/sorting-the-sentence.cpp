@@ -15,10 +15,9 @@ public:
             }
          }
          string ans;
-         for(int i=1;i<=9;i++){
+         for(int i=0;i<10;i++){
              ans+=position[i];
          }
-         
         return ans.erase(0, 1);
          
 
